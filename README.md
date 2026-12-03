@@ -1,4 +1,8 @@
-## Hi, I'm Alessandro 👋
+<h1 align="center">Hi, I'm Alessandro 👋</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=520&lines=Java+Backend+Developer;Spring+Boot+%C2%B7+Kafka+%C2%B7+Keycloak;Kubernetes+%26+GitOps+enthusiast" alt="Java Backend Developer · Spring Boot · Kafka · Keycloak · Kubernetes & GitOps enthusiast" />
+</p>
 
 **Java Backend Developer** based in Padova, Italy, with 5 years of experience building microservices and monoliths in both product and consulting teams.
 
@@ -10,16 +14,11 @@ I work mostly on **security and access management** (OAuth 2.0, Keycloak), **app
 
 ### 🛠️ Tech stack
 
-| Area | Technologies |
-|---|---|
-| Languages | Java (8, 17, 21), SQL, JavaScript |
-| Frameworks | Spring, Spring Boot, Hibernate/JPA |
-| Security | OAuth 2.0, Keycloak, OWASP Dependency-Check, Nexus IQ |
-| Messaging | Apache Kafka, ActiveMQ, MQTT, Spring Cloud Data Flow |
-| Databases | PostgreSQL, MySQL, MongoDB |
-| DevOps | Docker, Kubernetes, GitLab CI/CD, Maven, Flux CD |
-| Testing & quality | JUnit, Mockito, SonarQube |
-| Monitoring | Prometheus, Grafana, Kibana |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,kafka,postgres,mysql,mongodb,docker,kubernetes,maven,gitlab,git,prometheus,grafana,raspberrypi,linux&perline=8" alt="Java, Spring, Kafka, PostgreSQL, MySQL, MongoDB, Docker, Kubernetes, Maven, GitLab, Git, Prometheus, Grafana, Raspberry Pi, Linux" />
+</p>
+
+<p align="center"><sub>Also: OAuth 2.0 · Keycloak · Hibernate/JPA · Spring Cloud Data Flow · ActiveMQ · MQTT · JUnit · Mockito · SonarQube · OWASP Dependency-Check · Nexus IQ · Kibana · Flux CD</sub></p>
 
 ### 📌 Featured project
 
